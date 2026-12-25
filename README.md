@@ -2,13 +2,19 @@
   <img src="./assets/banner.svg" width="100%" alt="Uday Ramageri — Backend, Full-stack and Product Engineering. B.E. Information Science and Engineering, BMS College of Engineering, Bangalore, 2027." />
 </p>
 
+<p align="center"><b>Open to SDE internships and 2027 new-grad software engineering roles.</b></p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/udayramageri09/">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/uday_ramageri09/">LeetCode</a> ·
-  <a href="mailto:udayramageriofficial09@gmail.com">udayramageriofficial09@gmail.com</a>
+  <a href="https://www.linkedin.com/in/udayramageri09/"><img src="./assets/linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/uday_ramageri09/"><img src="./assets/leetcode.svg" height="34" alt="LeetCode" /></a>
+  <a href="mailto:udayramageriofficial09@gmail.com"><img src="./assets/email.svg" height="34" alt="Email: udayramageriofficial09@gmail.com" /></a>
 </p>
 
-I build backend services and full-stack products end to end: APIs, data models, dashboards, tests and CI, with documentation that explains how they work.
+## About
+
+Final-year Information Science student at BMS College of Engineering, focused on software engineering and full-stack development. I build backend services and full-stack products end to end, from APIs and data models to dashboards, tests and CI, on a strong foundation in computer science fundamentals and system design.
+
+*Guiding principle: "Unlearn to learn."*
 
 ## At a glance
 
@@ -17,8 +23,8 @@ I build backend services and full-stack products end to end: APIs, data models, 
 | **CGPA 8.7 / 10** | B.E. Information Science and Engineering, BMSCE (2023–2027) |
 | **TCS NQT 2026** | Selected for the TCS Prime role, top 3% of 900+ BMSCE candidates |
 | **Infosys HackWithInfy 2026** | Selected for the DSE role, top 1% of 700+ BMSCE candidates |
-| **IEEE Bangalore Section Scholarship 2026** | One of 50 recipients across 125+ student branches |
-| **Web Development Lead, BMSCE IEEE** | Led the [branch portal](https://www.bmsceieee.com/): 200+ new members and 150+ IEEEXtreme registrations, cutting registration time by 80% and 90% |
+| **IEEE Bangalore Section Student Scholarship 2026** | One of 50 recipients across 125+ student branches |
+| **Web Development Lead** | [BMSCE IEEE Student Branch](https://www.bmsceieee.com/): 200+ new members and 150+ IEEEXtreme registrations; registration time cut by 80% and 90% |
 
 ## Projects
 
@@ -37,18 +43,14 @@ I build backend services and full-stack products end to end: APIs, data models, 
 
 ## Tech stack
 
-**Languages:** TypeScript, JavaScript, C++, Python, SQL<br>
-**Backend:** Node.js, Express, REST APIs, FastAPI, authentication and authorization<br>
-**Frontend:** React, Next.js, Tailwind CSS<br>
-**Data:** PostgreSQL, MySQL, Redis, Prisma<br>
-**Testing and DevOps:** Vitest, Playwright, pytest, Docker, GitHub Actions
+<p align="center">
+  <img src="./assets/techstack.svg" width="100%" alt="Languages: TypeScript, JavaScript, C++, Python, SQL. Backend: Node.js, Express, FastAPI, REST APIs, authentication and authorization. Frontend: React, Next.js, Tailwind CSS. Data: PostgreSQL, MySQL, Redis, Prisma. Testing and DevOps: Vitest, Playwright, pytest, Docker, GitHub Actions." />
+</p>
 
-## Leadership
+## Beyond code
 
-- **Placement Coordinator**, ISE 2027 batch at BMSCE, elected by my class
-- **Vice Chairperson**, BMSCE IEEE Student Branch (2025)
+- **Placement Coordinator**, Dept. of ISE, BMSCE (present)
+- **Former Vice Chairperson**, BMSCE IEEE Student Branch
 - **Bangalore Section Co-Lead**, IEEEXtreme 19.0
 
 <sub>Also built: <a href="https://github.com/udayramageri09/minisoc">MiniSoC</a> and <a href="https://github.com/udayramageri09/cloud-pulse">CloudPulse</a>, systems projects in C++ and Python.</sub>
-
-<p align="center"><sub>Open to SDE internships and 2027 new-grad software engineering roles.</sub></p>
