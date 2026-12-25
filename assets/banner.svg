@@ -27,11 +27,13 @@
   <text class="t fade d2" x="56" y="118" fill="#F0F6FC" font-size="46" font-weight="700">Uday Ramageri<tspan class="cursor" fill="#2F81F7">_</tspan></text>
   <text class="t fade d3" x="56" y="152" fill="#9198A1" font-size="16">B.E. Information Science and Engineering · BMS College of Engineering, Bangalore · 2027</text>
   <g class="t fade d4" font-size="14">
-    <rect x="56" y="174" width="88" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
-    <text x="100.0" y="194" fill="#C9D1D9" text-anchor="middle">CGPA 8.7</text>
-    <rect x="154" y="174" width="164" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
-    <text x="236.0" y="194" fill="#C9D1D9" text-anchor="middle">TCS Prime · Top 3%</text>
-    <rect x="328" y="174" width="180" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
-    <text x="418.0" y="194" fill="#C9D1D9" text-anchor="middle">Infosys DSE · Top 1%</text>
+    <rect x="56" y="174" width="164" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
+    <text x="138.0" y="194" fill="#C9D1D9" text-anchor="middle">TCS Prime · Top 3%</text>
+    <rect x="230" y="174" width="180" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
+    <text x="320.0" y="194" fill="#C9D1D9" text-anchor="middle">Infosys DSE · Top 1%</text>
+    <rect x="420" y="174" width="195" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
+    <text x="517.5" y="194" fill="#C9D1D9" text-anchor="middle">IEEE Scholar · 1 of 50</text>
+    <rect x="625" y="174" width="88" height="30" rx="15" fill="#161B22" stroke="#3D444D"/>
+    <text x="669.0" y="194" fill="#C9D1D9" text-anchor="middle">CGPA 8.7</text>
   </g>
 </svg>

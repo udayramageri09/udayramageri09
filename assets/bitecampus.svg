@@ -1,22 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="BiteCampus: Hostel-mess platform for a planned BMSCE pilot. Google sign-in, sessions, roles and audit log built; QR meal redemption next.">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="360" viewBox="0 0 420 360" role="img" aria-label="BiteCampus (In progress, 25%): Paper and static meal tickets get shared and reused. BiteCampus gives each hosteller one digital coupon per meal, redeemed exactly once at a rotating entrance QR.">
   <title>BiteCampus</title>
   <style>
     .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .card { animation: rise 0.8s ease-out 0.2s backwards; }
+    .card { animation: rise 0.8s ease-out 0.20s backwards; }
     @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-    .bar { animation: grow 1.2s ease-out 0.5s both; transform-origin: left; }
+    .fill { transform-box: fill-box; transform-origin: left center; animation: grow 1.6s cubic-bezier(.2,.8,.2,1) 0.60s backwards; }
     @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    @media (prefers-reduced-motion: reduce) { .card, .bar { animation: none; } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .card, .fill, .pulse { animation: none; } }
   </style>
   <g class="card t">
-    <rect x="0.5" y="0.5" width="419" height="189" rx="12" fill="#0D1117" stroke="#21262D"/>
-    <rect class="bar" x="24" y="0.5" width="60" height="3" rx="1.5" fill="#D29922"/>
+    <rect x="0.5" y="0.5" width="419" height="359" rx="12" fill="#0D1117" stroke="#21262D"/>
     <text x="24" y="44" fill="#F0F6FC" font-size="22" font-weight="700">BiteCampus</text>
     <rect x="297" y="27" width="99" height="22" rx="11" fill="none" stroke="#9E6A03"/>
+    <circle class="pulse" cx="287" cy="38" r="3.5" fill="#D29922"/>
     <text x="346.5" y="42" fill="#D29922" font-size="12" text-anchor="middle">In progress</text>
-    <text x="24" y="78" fill="#9198A1" font-size="14">Hostel-mess platform for a planned BMSCE pilot.</text>
-    <text x="24" y="99" fill="#9198A1" font-size="14">Google sign-in, sessions, roles and audit log built;</text>
-    <text x="24" y="120" fill="#9198A1" font-size="14">QR meal redemption next.</text>
-    <text x="24" y="166" fill="#7D8590" font-size="12">TypeScript · React · Express · PostgreSQL</text>
+    <text x="24" y="74" fill="#7D8590" font-size="11" font-weight="600" letter-spacing="1.2">PROBLEM</text>
+    <text x="24" y="94" fill="#C9D1D9" font-size="13.5">Paper and static meal tickets get shared and reused.</text>
+    <text x="24" y="113" fill="#C9D1D9" font-size="13.5">BiteCampus gives each hosteller one digital coupon per</text>
+    <text x="24" y="132" fill="#C9D1D9" font-size="13.5">meal, redeemed exactly once at a rotating entrance QR.</text>
+    <text x="24" y="162" fill="#7D8590" font-size="11" font-weight="600" letter-spacing="1.2">TARGET METRICS</text>
+    <text x="396" y="162" fill="#9E6A03" font-size="10.5" text-anchor="end">estimated, not yet measured</text>
+    <rect x="24.0" y="172" width="118.7" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="36.0" y="196" fill="#F0F6FC" font-size="17" font-weight="700">~500</text>
+    <text x="36.0" y="215" fill="#8B949E" font-size="11">pilot students</text>
+    <rect x="150.7" y="172" width="118.7" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="162.7" y="196" fill="#F0F6FC" font-size="17" font-weight="700">1×</text>
+    <text x="162.7" y="215" fill="#8B949E" font-size="11">use per coupon</text>
+    <rect x="277.3" y="172" width="118.7" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="289.3" y="196" fill="#F0F6FC" font-size="17" font-weight="700">&lt; 1 s</text>
+    <text x="289.3" y="215" fill="#8B949E" font-size="11">p95 redemption</text>
+    <text x="24" y="258" fill="#7D8590" font-size="11" font-weight="600" letter-spacing="1.2">PROGRESS</text>
+    <text x="396" y="258" fill="#C9D1D9" font-size="11.5" text-anchor="end">25% · sign-in and roles built</text>
+    <rect x="24" y="267" width="372" height="6" rx="3" fill="#21262D"/>
+    <rect class="fill" x="24" y="267" width="93.0" height="6" rx="3" fill="#D29922"/>
+    <rect x="24" y="292" width="84" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="66.0" y="308" fill="#C9D1D9" font-size="11.5" text-anchor="middle">TypeScript</text>
+    <rect x="114" y="292" width="51" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="139.5" y="308" fill="#C9D1D9" font-size="11.5" text-anchor="middle">React</text>
+    <rect x="171" y="292" width="64" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="203.0" y="308" fill="#C9D1D9" font-size="11.5" text-anchor="middle">Express</text>
+    <rect x="241" y="292" width="84" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="283.0" y="308" fill="#C9D1D9" font-size="11.5" text-anchor="middle">PostgreSQL</text>
+    <rect x="331" y="292" width="57" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="359.5" y="308" fill="#C9D1D9" font-size="11.5" text-anchor="middle">Prisma</text>
+    <rect x="24" y="322" width="37" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="42.5" y="338" fill="#C9D1D9" font-size="11.5" text-anchor="middle">Zod</text>
+    <rect x="67" y="322" width="57" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="95.5" y="338" fill="#C9D1D9" font-size="11.5" text-anchor="middle">Vitest</text>
   </g>
 </svg>
