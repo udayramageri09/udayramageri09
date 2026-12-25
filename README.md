@@ -1,18 +1,14 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Uday Ramageri — Backend, Full-stack and Product Engineering. B.E. Information Science and Engineering, BMS College of Engineering, Bangalore, 2027." />
+</p>
 
-# Uday Ramageri
+<p align="center">
+  <a href="https://www.linkedin.com/in/udayramageri09/">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/uday_ramageri09/">LeetCode</a> ·
+  <a href="mailto:udayramageriofficial09@gmail.com">udayramageriofficial09@gmail.com</a>
+</p>
 
-**B.E. Information Science and Engineering · BMS College of Engineering, Bangalore · Class of 2027**
-
-I build backend systems, developer tooling and full-stack apps with real databases, tests and CI, and I write down how they work.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-udayramageri09-1F2328?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/udayramageri09/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-uday__ramageri09-1F2328?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/uday_ramageri09/)
-[![Email](https://img.shields.io/badge/Email-udayramageriofficial09%40gmail.com-1F2328?style=flat-square&logo=gmail&logoColor=white)](mailto:udayramageriofficial09@gmail.com)
-
-</div>
-
----
+I build backend services and full-stack products end to end: APIs, data models, dashboards, tests and CI, with documentation that explains how they work.
 
 ## At a glance
 
@@ -24,50 +20,28 @@ I build backend systems, developer tooling and full-stack apps with real databas
 | **IEEE Bangalore Section Scholarship 2026** | One of 50 recipients across 125+ student branches |
 | **Web Development Lead, BMSCE IEEE** | Led the [branch portal](https://www.bmsceieee.com/): 200+ new members and 150+ IEEEXtreme registrations, cutting registration time by 80% and 90% |
 
----
+## Projects
 
-## Featured projects
-
-### Backend and full-stack
-
-| Project | Status | What it does | Built with |
-|---|---|---|---|
-| [**SPIDR**](https://github.com/udayramageri09/spidr) | ![Completed](https://img.shields.io/badge/status-completed-2DA44E?style=flat-square) | Maps service dependencies and shows what breaks when one fails. Reverse-BFS blast-radius analysis, an incident mode that ranks likely root causes with evidence, a health dashboard (cycles, high-risk services, missing on-call owners) and what-if simulation. Every workspace route goes through one authorization middleware. Unit, integration (real MySQL) and Playwright tests run in CI. | TypeScript, React, React Flow, Express, Prisma, MySQL, Docker Compose, GitHub Actions |
-| [**FinSphere**](https://github.com/udayramageri09/fin-sphere-major-project) | ![Completed](https://img.shields.io/badge/status-completed-2DA44E?style=flat-square) | A student personal-finance web app (academic major project, faculty demo October 2026). Record or import transactions (including OCR from statement images), track goals, debts and investments, and get regression forecasts, anomaly detection and spending clusters from a private Python service. | React, Express, PostgreSQL, FastAPI, scikit-learn, Tesseract, GitHub Actions |
-| [**BiteCampus**](https://github.com/udayramageri09/bitecampus) | ![In progress](https://img.shields.io/badge/status-in%20progress-BF8700?style=flat-square) | A hostel-mess platform designed for a ~500-student BMSCE pilot. **Built so far:** Express 5 API foundation, Google sign-in with server-side sessions, role and permission checks, rate limiting and an append-only audit log enforced by a database trigger. **Next:** automatic daily meal booking and exactly-once QR redemption at the mess entrance. | TypeScript, React, Express, PostgreSQL, Prisma, Zod, Vitest |
-
-### Systems
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**MiniSoC**](https://github.com/udayramageri09/minisoc) | A SystemC/TLM-2.0 virtual prototype of a small SoC. Firmware and Tcl tests run on modelled hardware (bus, UART, timer, interrupt controller), with a parallel regression that buckets failures and sanitizer builds in CI. | C++17, SystemC, TLM-2.0, Tcl, Python, CMake |
-| [**CloudPulse**](https://github.com/udayramageri09/cloud-pulse) | A dependency-free Linux and network diagnostics CLI. Reads host metrics from `/proc`, runs DNS, TCP, HTTP and TLS-expiry checks concurrently, and is tested end to end against a Docker failure lab. | Python, Linux, Docker Compose, Nginx, pytest |
-
-### Building now
-
-| Project | Stage | Goal |
-|---|---|---|
-| [**Vitals**](https://github.com/udayramageri09/vitals) | ![Early](https://img.shields.io/badge/stage-setup%20done-6E7781?style=flat-square) | An uptime monitor that times DNS, TCP, TLS and HTTP separately, with workers coordinated through PostgreSQL row leases so no check runs twice. |
-| [**ClaimGuard**](https://github.com/udayramageri09/claimguard) | ![Early](https://img.shields.io/badge/stage-setup%20done-6E7781?style=flat-square) | A service that scores synthetic healthcare claims for denial risk before billing and sends risky ones to human review. |
-| [**HireSync**](https://github.com/udayramageri09/hire-sync) | ![Prototype](https://img.shields.io/badge/stage-prototype-6E7781?style=flat-square) | A campus placement tracker. The front-end prototype works on mock data; the backend and database are next. |
-
----
+<p>
+  <a href="https://github.com/udayramageri09/spidr"><img src="./assets/spidr.svg" width="49%" alt="SPIDR — Completed. Service dependency mapping with reverse-BFS blast-radius analysis, incident root-cause ranking and a health dashboard." /></a>
+  <a href="https://github.com/udayramageri09/fin-sphere-major-project"><img src="./assets/finsphere.svg" width="49%" alt="FinSphere — Completed. Student finance app with OCR statement import, regression forecasts and anomaly detection." /></a>
+</p>
+<p>
+  <a href="https://github.com/udayramageri09/bitecampus"><img src="./assets/bitecampus.svg" width="49%" alt="BiteCampus — In progress. Hostel-mess platform; sign-in, sessions, roles and audit log built." /></a>
+  <a href="https://github.com/udayramageri09/vitals"><img src="./assets/vitals.svg" width="49%" alt="Vitals — Building. Uptime monitor timing DNS, TCP, TLS and HTTP separately." /></a>
+</p>
+<p>
+  <a href="https://github.com/udayramageri09/claimguard"><img src="./assets/claimguard.svg" width="49%" alt="ClaimGuard — Building. Denial-risk scoring for synthetic healthcare claims." /></a>
+  <a href="https://github.com/udayramageri09/hire-sync"><img src="./assets/hiresync.svg" width="49%" alt="HireSync — Prototype. Campus placement tracker." /></a>
+</p>
 
 ## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,bash&theme=light" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,fastapi&theme=light" alt="Web" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma&theme=light" alt="Data" /><br/>
-  <img src="https://skillicons.dev/icons?i=linux,docker,githubactions,git,cmake&theme=light" alt="Tooling" />
-</p>
-
-**Languages:** C++, C, Python, TypeScript, JavaScript, Tcl, Bash, SQL<br>
-**Systems:** Linux (`/proc`, processes, signals), GDB, SystemC/TLM-2.0, TCP/IP, DNS, HTTP, TLS<br>
-**Web and data:** Node.js, Express, React, Next.js, Tailwind CSS, FastAPI, PostgreSQL, MySQL, Prisma<br>
-**Testing and CI:** Vitest, Playwright, pytest, AddressSanitizer, Docker, GitHub Actions
-
----
+**Languages:** TypeScript, JavaScript, C++, Python, SQL<br>
+**Backend:** Node.js, Express, REST APIs, FastAPI, authentication and authorization<br>
+**Frontend:** React, Next.js, Tailwind CSS<br>
+**Data:** PostgreSQL, MySQL, Redis, Prisma<br>
+**Testing and DevOps:** Vitest, Playwright, pytest, Docker, GitHub Actions
 
 ## Leadership
 
@@ -75,11 +49,6 @@ I build backend systems, developer tooling and full-stack apps with real databas
 - **Vice Chairperson**, BMSCE IEEE Student Branch (2025)
 - **Bangalore Section Co-Lead**, IEEEXtreme 19.0
 
----
+<sub>Also built: <a href="https://github.com/udayramageri09/minisoc">MiniSoC</a> and <a href="https://github.com/udayramageri09/cloud-pulse">CloudPulse</a>, systems projects in C++ and Python.</sub>
 
-<div align="center">
-
-**Open to SDE internships and 2027 new-grad software engineering roles.**
-[LinkedIn](https://www.linkedin.com/in/udayramageri09/) · [LeetCode](https://leetcode.com/u/uday_ramageri09/) · udayramageriofficial09@gmail.com
-
-</div>
+<p align="center"><sub>Open to SDE internships and 2027 new-grad software engineering roles.</sub></p>
