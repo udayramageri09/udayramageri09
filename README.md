@@ -41,6 +41,12 @@ Final-year Information Science student at BMS College of Engineering, focused on
   <a href="https://github.com/udayramageri09/hire-sync"><img src="./assets/hiresync.svg" width="49%" alt="HireSync — Prototype. Campus placement tracker." /></a>
 </p>
 
+## Coding profile
+
+<p align="center">
+  <a href="https://leetcode.com/u/uday_ramageri09/"><img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats for uday_ramageri09 as of December 2026: 227 of 4,152 problems solved (Easy 82, Medium 117, Hard 28), global rank 771,371, 2 badges, 145 active days, 1,200 submissions this year." /></a>
+</p>
+
 ## Tech stack
 
 <p align="center">
