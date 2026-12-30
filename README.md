@@ -29,22 +29,22 @@ Final-year Information Science student at BMS College of Engineering, focused on
 ## Projects
 
 <p>
-  <a href="https://github.com/udayramageri09/spidr"><img src="./assets/spidr.svg" width="49%" alt="SPIDR — Completed. Service dependency mapping with reverse-BFS blast-radius analysis, incident root-cause ranking and a health dashboard." /></a>
+  <a href="https://github.com/udayramageri09/vitals"><img src="./assets/vitals.svg" width="49%" alt="Vitals — In progress. Uptime monitor timing DNS, TCP, TLS and HTTP separately; 10,000 checks per minute at 15 ms p99 scheduling delay, zero duplicates across 600,000 runs." /></a>
+  <a href="https://github.com/udayramageri09/spidr"><img src="./assets/spidr.svg" width="49%" alt="SPIDR — Completed. Service dependency mapping with 38 REST endpoints, reverse-BFS blast-radius analysis, Tarjan cycle detection and 336 automated tests." /></a>
+</p>
+<p>
   <a href="https://github.com/udayramageri09/fin-sphere-major-project"><img src="./assets/finsphere.svg" width="49%" alt="FinSphere — Completed. Student finance app with OCR statement import, regression forecasts and anomaly detection." /></a>
-</p>
-<p>
   <a href="https://github.com/udayramageri09/bitecampus"><img src="./assets/bitecampus.svg" width="49%" alt="BiteCampus — In progress. Hostel-mess platform; sign-in, sessions, roles and audit log built." /></a>
-  <a href="https://github.com/udayramageri09/vitals"><img src="./assets/vitals.svg" width="49%" alt="Vitals — Building. Uptime monitor timing DNS, TCP, TLS and HTTP separately." /></a>
 </p>
 <p>
-  <a href="https://github.com/udayramageri09/claimguard"><img src="./assets/claimguard.svg" width="49%" alt="ClaimGuard — Building. Denial-risk scoring for synthetic healthcare claims." /></a>
   <a href="https://github.com/udayramageri09/hire-sync"><img src="./assets/hiresync.svg" width="49%" alt="HireSync — Prototype. Campus placement tracker." /></a>
+  <a href="https://github.com/udayramageri09/claimguard"><img src="./assets/claimguard.svg" width="49%" alt="ClaimGuard — Building. Denial-risk scoring for synthetic healthcare claims." /></a>
 </p>
 
 ## Coding profile
 
 <p align="center">
-  <a href="https://leetcode.com/u/uday_ramageri09/"><img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats for uday_ramageri09 as of December 2026: 227 of 4,152 problems solved (Easy 82, Medium 117, Hard 28), global rank 771,371, 2 badges, 145 active days, 1,200 submissions this year." /></a>
+  <a href="https://leetcode.com/u/uday_ramageri09/"><img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats for uday_ramageri09 as of December 2026: 231 of 4,157 problems solved (Easy 83, Medium 120, Hard 28), global rank 756,688, 2 badges, 147 active days, 1,213 submissions in the past year." /></a>
 </p>
 
 ## Tech stack
