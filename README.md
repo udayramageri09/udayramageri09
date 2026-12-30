@@ -16,15 +16,23 @@ Final-year Information Science student at BMS College of Engineering, focused on
 
 *Guiding principle: "Unlearn to learn."*
 
-## At a glance
+## Achievements
 
-| Highlight | Detail |
+| Achievement | Detail |
 |---|---|
-| **CGPA 8.7 / 10** | B.E. Information Science and Engineering, BMSCE (2023–2027) |
-| **TCS NQT 2026** | Selected for the TCS Prime role, top 3% of 900+ BMSCE candidates |
-| **Infosys HackWithInfy 2026** | Selected for the DSE role, top 1% of 700+ BMSCE candidates |
-| **IEEE Bangalore Section Student Scholarship 2026** | One of 50 recipients across 125+ student branches |
-| **Web Development Lead** | [BMSCE IEEE Student Branch](https://www.bmsceieee.com/): 200+ new members and 150+ IEEEXtreme registrations; registration time cut by 80% and 90% |
+| **TCS NQT 2026** | Selected for the TCS Prime role, ranking in the top 3% of 900+ BMSCE candidates |
+| **Infosys HackWithInfy 2026** | Selected for the DSE role, ranking in the top 1% of 700+ BMSCE candidates |
+| **LeetCode** | 230+ problems solved (145+ Medium and Hard); 100 Days Badge 2026 |
+| **IEEE Bangalore Section Scholarship 2026** | Selected as one of 50 recipients across 125+ student branches |
+
+## Responsibilities held
+
+| Role | Organisation | Period |
+|---|---|---|
+| **Web Development Lead** | [BMSCE IEEE Student Branch](https://www.bmsceieee.com/): led the membership and IEEEXtreme registration portal; 200+ new members, 150+ registrations, registration time cut by 80% and 90% | Jan 2025 – Jan 2026 |
+| **Placement Coordinator** | Dept. of ISE, BMSCE | Jul 2025 – Present |
+| **Vice Chairperson** | BMSCE IEEE Student Branch | Jan 2025 – Jan 2026 |
+| **Bangalore Section Co-Lead** | IEEEXtreme 19.0 | May 2025 – Dec 2025 |
 
 ## Projects
 
